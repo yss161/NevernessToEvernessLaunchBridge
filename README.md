@@ -2,6 +2,8 @@
 - 面向 Windows 游戏的独立启动与进程生命周期桥接器集合。
 - 用于绕过游戏厂商不能直接启动游戏本体的限制，从而达到通过执行一个exe即可启动的目的
 
+> **修改版说明**：本仓库是 [Clearlove0923/GameLaunchBridges](https://github.com/Clearlove0923/GameLaunchBridges) 的独立修改版，主要改动是异环桥接器的待更新资源快速检测（详见 [`NevernessToEverness/README.md`](NevernessToEverness/README.md) 和 [`docs/NevernessToEvernessLaunchBridge.md`](docs/NevernessToEvernessLaunchBridge.md)），并附带 GitHub Actions 自动编译（`Actions` → `Build Neverness to Everness bridge`）。原项目及代码版权归原作者所有，本仓库与原作者无关，也未获其官方背书。
+
 ## 目录
 
 | 游戏 | 目录 | 状态 |

@@ -1,0 +1,28 @@
+name: Build Neverness to Everness bridge
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['nte-*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build
+        shell: pwsh
+        run: .\NevernessToEverness\build.ps1
+      - name: Test
+        shell: pwsh
+        run: .\NevernessToEverness\tests\Test-Bridge.ps1
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NevernessToEvernessLaunchBridge-fixed
+          path: NevernessToEverness/Release/NevernessToEvernessLaunchBridge.exe
